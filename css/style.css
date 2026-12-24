@@ -198,52 +198,89 @@ ul {
   color: var(--primary);
 }
 
-/* ========== HERO ========== */
+/* ==================================
+   ST XAVIER'S SCHOOL - IMAGE HERO
+================================== */
+
 .hero {
-  background: linear-gradient(135deg, hsl(240, 5%, 96%) 0%, hwb(180 98% 2%) 50%, hsl(210, 4%, 90%) 100%);
-  color: white;
-  padding: 100px 0 120px;
-  position: relative;
-  overflow: hidden;
+    min-height: 620px;
+    width: 100%;
+
+    background-image: url('../assets/school-campus.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    background-color: transparent;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 20px;
 }
+
+/* No solid colour overlay */
 
 .hero::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  right: -20%;
-  width: 600px;
-  height: 600px;
-  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
-  border-radius: 50%;
+    content: none !important;
 }
 
-.hero .container {
-  position: relative;
-  z-index: 1;
-  text-align: center;
+.hero-content {
+    width: 100%;
+    max-width: 1000px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-label {
+    display: inline-block;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px rgba(0,0,0,.9);
 }
 
 .hero h1 {
-  font-size: 3rem;
-  font-weight: 800;
-  margin-bottom: 20px;
-  line-height: 1.2;
+    color: white;
+    font-size: clamp(36px, 6vw, 65px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 0 3px 12px rgba(0,0,0,.95);
 }
 
 .hero p {
-  font-size: 1.35rem;
-  opacity: 0.95;
-  max-width: 700px;
-  margin: 0 auto 35px;
+    color: white;
+    font-size: clamp(16px, 2.5vw, 23px);
+    margin-bottom: 32px;
+    text-shadow: 0 2px 8px rgba(0,0,0,.95);
 }
 
 .hero-buttons {
-  display: flex;
-  gap: 15px;
-  justify-content: center;
-  flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
+
+@media(max-width: 600px) {
+    .hero {
+        min-height: 500px;
+        background-position: center;
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+}
+
 
 /* ========== SECTIONS ========== */
 section {
